@@ -1,0 +1,44 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/auditor/re2/hunk/helmet_col"
+	"$bumpmap" "models/auditor/re2/hunk/helmet_nml"
+	"$color2" "[0.0 0.0 0.0]"
+	//"$blendTintByBaseAlpha"	"1"
+	"$additive" "1"
+	//$translucent 1
+	$ambientocclusion 0
+	//$no_draw 1
+	//"$selfillum" "1"
+	//"$selfillummaskscale" "15"
+	//"$selfillummask" "/chr_ying_main_emi"
+	
+
+	//"$envmap" "/metal_generic_002"					
+	"$envmaptint" "[0.04 0.04 0.04]"				
+
+	//ReflectionsDir
+	
+	//"$phongexponent" "2"	
+	"$phongexponenttexture" "models/auditor/re2/hunk/shared/green"
+		
+	//"$phongwarptexture"		"models/auditor/re2/hunk/Shared/phongwarp2"		
+	$lightwarptexture "models/auditor/re2/hunk/Shared/lightwarp_soft"
+	"$normalmapalphaenvmapmask" 1	
+	"$phong" "1"
+	"$phongalbedotint" "1"
+        "$phongboost"	"0.15"
+	"$phongfresnelranges"	"[1 2 4]"
+	"$halflambert" "1"
+
+	"$rimlight" "1"
+	"$rimlightexponent" "1"
+	"$rimlightboost" "0.9"
+
+	"$nocull" "1"
+
+"$detail" "models\survivors\survivor_it"
+	$detailscale 3
+	$detailblendfactor 1.2
+	$detailblendmode 0
+
+}
