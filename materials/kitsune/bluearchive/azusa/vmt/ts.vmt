@@ -1,0 +1,18 @@
+patch
+{
+	include								"materials\Kitsune\Shared\VMT\Kitsune_shared_base-parameters.vmt"
+	insert
+	{
+		$basetexture 				"Kitsune\bluearchive\Azusa\ts"
+		
+		$selfillum ""
+		
+		$translucent				1
+		
+		$detail 					"Kitsune\bluearchive\Azusa\ts"     
+		$detailblendfactor 			".02"  		    			 
+		$detailblendmode			"5"       						 
+		$detailtint 				"[1 1 1]"    					 
+		$detailscale       			"1"
+	}
+}

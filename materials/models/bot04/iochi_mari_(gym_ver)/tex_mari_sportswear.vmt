@@ -1,7 +1,0 @@
-"VertexlitGeneric"
-{
-	"$basetexture" "models/bot04/Iochi_Mari_(Gym_ver)/Tex_Mari_SportsWear"
-      "$lightwarpTexture" "models\bot04\Iochi_Mari_(Gym_ver)\basewarp"
-	"$nocull" 1
-	"$nodecal" 1
-}
