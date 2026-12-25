@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	$basetexture "models/MiSide/null"
+	$translucent 1
+}

@@ -1,0 +1,8 @@
+patch
+{
+	include "materials\IA-NanaNana\Lappland\it.vmt"
+	insert
+	{
+		"$basetexture" "IA-NanaNana\Lappland\hair"
+	}
+}

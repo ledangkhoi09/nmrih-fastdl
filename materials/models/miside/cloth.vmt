@@ -1,0 +1,7 @@
+"VertexlitGeneric"
+{
+    "$basetexture" "models/MiSide/Cloth_d"
+    "$lightwarptexture" "models/MiSide/lightwarp"
+    "$halflambert" "1"
+	"$nocull" "1"
+}

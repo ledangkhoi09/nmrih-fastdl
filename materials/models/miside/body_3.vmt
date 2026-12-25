@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+    "$basetexture" "models/MiSide/Body_3_d"
+    "$lightwarptexture" "models/MiSide/lightwarp"
+    "$halflambert" "1"
+}

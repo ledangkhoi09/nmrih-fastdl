@@ -1,0 +1,22 @@
+VertexLitGeneric
+{
+	"$bumpmap" "IA-NanaNana\Lappland\shader\normal"
+	"$lightwarptexture" "IA-NanaNana\Lappland\shader\basewarp"
+	
+	"$phong" "1"
+	"$phongboost"	"2.5"
+	"$phongalbedotint" "1"
+	"$phongexponenttexture" "IA-NanaNana\Lappland\shader\phong_exp"
+	"$phongfresnelranges"	"[0 0 0]"
+	
+	"$rimlight"               "1"
+	"$rimlightexponent"       "3"
+	"$rimlightboost"          "4"
+	
+	$alphatest 1
+	$allowalphatocoverage 1
+	$nocull 1
+	$nodecal 1
+	$halflambert 1
+	$ambientocclusion 1
+}

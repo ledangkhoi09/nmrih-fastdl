@@ -1,0 +1,9 @@
+patch
+{
+	include								"materials\Kitsune\Shared\VMT\Kitsune_shared_base-parameters.vmt"
+	insert
+	{
+		$basetexture "Kitsune\Shared\black_outline"
+		$nocull ""
+	}
+}

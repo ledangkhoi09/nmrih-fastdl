@@ -1,0 +1,14 @@
+patch
+{
+	include "materials\IA-NanaNana\Lappland\shader.vmt"
+	insert
+	{
+		"$basetexture" "IA-NanaNana\Lappland\emoji"
+	}
+	replace
+	{
+		"$lightwarptexture" "IA-NanaNana\Lappland\shader\eyewarp"
+		"$phongboost"	"10"
+		"$phongfresnelranges"	"[0 0 1]"
+	}
+}

@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/player/casual_cafe/tex_chr1025_00_face_diff"
+	"$model" "1"
+	"$alphatest" "1"
+	"$halflambert" "1"
+}

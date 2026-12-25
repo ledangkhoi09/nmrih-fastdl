@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/player/casual_cafe/tex_chr1025_00_eye0"
+	"$model" "1"
+	"$nocull" "1"
+	"$translucent" 1
+	"$halflambert" "1"
+}

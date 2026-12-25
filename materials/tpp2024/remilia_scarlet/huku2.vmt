@@ -1,0 +1,18 @@
+patch
+{
+	include	"materials\TPP2024\Remilia_Scarlet\basic.vmt"
+	insert
+	{
+
+	}
+	replace
+	{
+		"$basetexture" "TPP2024/Remilia_Scarlet/huku2"
+		"$nocull"		0
+		"$selfillum"		"1"
+		
+		"$phongboost"					".1"
+		"$phongfresnelranges"			"[0.6 1.6 0.35]"
+		"$PhongExponent"		"2"     
+	}
+}

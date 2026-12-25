@@ -1,0 +1,27 @@
+VertexlitGeneric
+{
+		"$basetexture" "TPP2024\Remilia_Scarlet\morph2"
+		
+		"$detail" "TPP2024\Remilia_Scarlet\morph2"
+		
+		"$detailscale" "1"
+		"$detailblendfactor" ".07"
+		"$detailblendmode" 5
+		"$detailtint" "[1 1 1]"
+
+		"$lightwarptexture" "TPP2024/Remilia_Scarlet/skinwarp"
+
+		"$nocull" 1        
+		"$nodecal" 1       
+		"$phong" "1"
+		"$phongalbedotint" "1"                
+		"$halflambert" "1"
+		"$phongboost"	".02"                 
+		"$PhongExponent" "1.0"                
+		"$phongfresnelranges"	"[1 .1 .1]"
+		"$alphatest"		1
+
+}
+
+
+

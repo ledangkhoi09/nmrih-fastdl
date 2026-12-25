@@ -1,0 +1,16 @@
+patch
+{
+	include								"materials\Kitsune\Shared\VMT\Kitsune_shared_base-parameters.vmt"
+	insert
+	{
+		$basetexture 				"Kitsune\bluearchive\Mika\Mika_hair_tex"
+		
+		$selfillum ""
+		
+		$detail 					"Kitsune\bluearchive\Mika\Mika_hair_tex"     
+		$detailblendfactor 			".05"  		    			 
+		$detailblendmode			"5"       						 
+		$detailtint 				"[1 1 1]"    					 
+		$detailscale       			"1"
+	}
+}

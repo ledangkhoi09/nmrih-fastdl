@@ -1,0 +1,12 @@
+patch
+{
+	include "materials\IA-NanaNana\Lappland\shader.vmt"
+	insert
+	{
+		"$basetexture" "IA-NanaNana\Lappland\face2"
+	}
+	replace
+	{
+		"$lightwarptexture" "IA-NanaNana\Lappland\shader\skinwarp"
+	}
+}

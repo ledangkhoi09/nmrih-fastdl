@@ -1,0 +1,22 @@
+"EyeRefract"
+{
+	"$iris" "models/MiSide/eye"
+	"$Envmap"	"models/MiSide/eye-reflection-cubemap"
+	
+	"$lightwarptexture" "models/MiSide/lightwarp"
+	"$AmbientOcclTexture" "models/MiSide/Face_d"
+	"$ambientocclcolor" "[0 0 0]"
+	
+	"$CorneaTexture"      "models/MiSide/eye-cornea"
+	"$CorneaBumpStrength" "1"			// Default 1.0
+	
+	"$EyeballRadius" "1.7"				// Default 0.5
+	"$Dilation" "0.5"					// Default 0.5
+	"$ParallaxStrength" "0"          // Default 0.25
+
+	"$nodecal" "1"
+	"$halflambert" "1"
+
+	"$RaytraceSphere" "1"				// Default 1
+	"$SphereTexkillCombo" "1"			// Default 1
+}
