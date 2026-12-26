@@ -1,0 +1,13 @@
+vertexlitgeneric
+{
+$baseTexture "models\player\slugcat_hunter\slugcat_body"
+$bumpmap "dev\flat_normal"
+$halflambert "1"
+$phong "1"
+$phongexponent ".1"
+$phongboost ".1"
+$phongfresnelranges "[.1 .1 .1]"
+$nodecal "1"
+$lightwarptexture "models\player\slugcat_hunter\lightwarp"
+
+}
