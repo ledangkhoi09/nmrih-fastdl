@@ -1,0 +1,28 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "TPP2023/Hakurei_Reimu/skin"
+	$lightwarptexture		"TPP2023/Hakurei_Reimu/skinwarp"
+	"$bumpmap" "TPP2023/Hakurei_Reimu/normal"
+
+	
+	$phong 1
+	$phongboost	0.02		
+		
+	$phongfresnelranges			1 .1 .1
+	$rimlight               1
+	$rimlightexponent       3
+	$rimlightboost          4
+	
+	$nocull   0 
+	"$nodecal" "1" 
+	"$selfillum" "1"
+	
+}
+
+
+
+
+
+
+
+
