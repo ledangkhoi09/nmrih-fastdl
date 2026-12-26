@@ -1,9 +1,0 @@
-VertexLitGeneric
-{
-    $basetexture "models/femme_soule/zoey/fs_locks"
-    $halflambert 1
-    $selfillum 0
-    $nocull 1
-    $ambientonly 1
-    $nodecal 1
-}
