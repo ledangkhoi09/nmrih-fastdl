@@ -1,0 +1,11 @@
+VertexLitGeneric
+{
+	$basetexture "models/femme_soule/zoey/fs_glove"
+	$color2 "[1 1 1]"
+	$halflambert 1
+	$phong 1
+	$phongexponent 14
+	$phongboost 0.5
+	$phongfresnelranges "[0.25 0.6 1.0]"
+	$nodecal 1
+}
