@@ -1,0 +1,10 @@
+"UnlitGeneric"
+{
+	"$basetexture" "models/niko_zoey/iris_eye"
+                "$nodecal" "1"
+                 "$lightwarptexture" "models/niko_zoey/kap_ani_lightwarp_eye25"
+                 "$bumpmap" "dev/bump_normal"
+                 "$phong" "1"
+                 "$phongboost"  "075"
+
+}

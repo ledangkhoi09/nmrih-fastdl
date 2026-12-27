@@ -1,0 +1,21 @@
+"EyeRefract"
+{
+
+                $iris "models/niko_zoey/iris_eye"
+	$CorneaTexture "models/niko_zoey/eye-cornea"
+	$AmbientOcclTexture "vgui/white"
+	$Envmap "Engine/eye-reflection-cubemap-"
+	$lightwarptexture "models/niko_zoey/kap_ani_lightwarp_eye25"
+               
+	
+	$halflambert 1
+	$nodecal "1"
+	$glossiness 0
+	$parallaxStrength "0"
+	$dilation "0.4"
+	$corneaBumpStrength "0"
+	$AmbientOcclColor "[0.1 0.1 0.1]"
+	
+	$raytraceSphere "0"
+	$sphereTexkillCombo "0"
+}
