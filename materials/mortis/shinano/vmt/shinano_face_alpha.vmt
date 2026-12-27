@@ -1,0 +1,19 @@
+Patch
+{
+	include								"materials\Yusano\shinano\vmt\Yusano_shared_base.vmt"
+	replace
+	{
+		$basetexture 					"mortis/Shinano/Shinano_face"
+		$lightwarptexture			"mortis\shinano\shader\warp_face"
+
+	}
+	insert
+	{
+		$detail 					"mortis/Shinano/Shinano_face"
+		$detailblendfactor 			".05"  		    			 
+		$detailblendmode			"5"       						 
+		$detailtint 				"[1 1 1]"    					 
+		$detailscale       			"1"
+		$selfillum ""
+	}
+}
