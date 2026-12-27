@@ -1,0 +1,13 @@
+
+patch
+{
+	include	"materials/DF_RE/mahiro/caizhi/shader/vmt-base.vmt"
+	insert
+	{
+		
+	}
+	replace
+	{
+	"$basetexture" "DF_RE/mahiro/caizhi/M4D.vtf"
+}
+}

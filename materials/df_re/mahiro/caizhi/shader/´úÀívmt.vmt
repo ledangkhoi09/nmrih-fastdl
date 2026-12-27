@@ -1,0 +1,12 @@
+patch
+{
+	include	"shader/vmt-base"
+	insert
+	{
+		
+	}
+	replace
+	{
+	"$basetexture" "diyu2024/GIRLS.FRONTLINE_2.EX/lenna/c_Lenna_eyeblend_d"
+	}
+}
